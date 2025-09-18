@@ -9,15 +9,28 @@ body {
   max-width: 800px;
 }
 
+@media (max-width: 430px) {
+  h1 {
+    font-size: 24px;
+  }
+  img {
+    display: none;
+  }
+  p {
+    text-align: center;
+  }
+}
+
 h1,
 h2,
 h3 {
   text-align: center;
   margin: 0;
+  font-family: monospace;
 }
 
 h1 {
-  font-size: 96px;
+  font-size: 75px;
 }
 
 h2 {
@@ -36,11 +49,17 @@ p {
   font-size: 18px;
   line-height: 1.5;
   text-align: center;
+  font-family: monospace;
+}
+
+a {
+  font-family: monospace;
 }
 
 .navigation-links {
   display: flex;
-  margin-top: 40px;
+  margin-top: 20px;
+  margin-bottom: 20px;
   justify-content: center;
 }
 
